@@ -37,7 +37,7 @@ while True:
         try:
             kg = float(input("Enter weight in kilograms: "))
             if kg < 0:
-                print("Distance cannot be negative!")
+                print("weight cannot be negative!")
             else:
                 print(f"Weight in pounds: {kilograms_to_pounds(kg):.2f}")
         except ValueError:
